@@ -228,3 +228,32 @@ footer h2 .together{color:inherit}
  .crane-flight{display:none}
  .launch{opacity:1!important;transform:none!important}
 }
+
+/* Internship availability and project details */
+:root:not(.light){--text:#d1cdc6;--muted:#bfb9b0}
+.internship{display:inline-flex;align-items:center;gap:.6rem;margin-top:1rem;font-size:clamp(.84rem,1.1vw,1rem);line-height:1.5;color:var(--text)}
+.internship:before{content:"";width:.48rem;height:.48rem;border-radius:50%;background:#80c69c;box-shadow:0 0 0 4px #80c69c19;margin-left:4px}
+.light .internship:before{background:#347953}
+.internship:hover,.highlight,.credential a{color:var(--accent)}
+.hero .actions{margin-top:1.45rem}
+.bio .credential{font-size:.91rem;margin-top:.7rem}
+.kind,.when{font-size:.85rem}
+.project .stack{color:var(--muted)}
+.project .links{gap:1rem 1.25rem}
+.drift{--tone:#efbb8a;--base:#463125}
+.drift .tabs{position:static;width:max-content;margin:1rem 0}
+.drift .bars{margin-top:1rem}
+.drift .rail div{background:var(--tone)}
+.drift .fine{min-height:4em}
+.drift .mini{height:auto;min-width:0}
+.drift{aspect-ratio:auto;min-height:clamp(22rem,29vw,26rem)}
+.drift .bars>div{gap:.35rem}
+.drift .tabs{max-width:100%;flex-wrap:wrap}
+@media(max-width:740px){.drift{min-height:21rem}.drift .tabs button{min-height:2.5rem}}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.cards article:hover h3{color:var(--accent)}.cards h3{transition:color .2s}}
+.drift .tabs button{padding-inline:.45rem}
+#driftguard{scroll-margin-top:var(--bar)}
+#featured-merges .merge-list>a:first-child{border-left:3px solid var(--accent);padding-left:1rem}
+@media(min-width:991px){nav a{font-size:.83rem}}
+@media(max-width:740px){.hero .actions{margin-top:1.15rem}.project .links{column-gap:1rem}}
+@media(max-width:380px){.drift .tabs button{font-size:.78rem}.project .links{column-gap:.75rem}}
