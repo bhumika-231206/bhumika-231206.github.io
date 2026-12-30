@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10100f">
+<title>One adapter, two names · Bhumika Gupta</title>
+<meta name="description" content="A client could request a LoRA adapter by its public name and pass validation. The same request could fail moments later when the worker tried to load it.">
+<link rel="icon" href="mark.svg?v=10" type="image/svg+xml">
+<link rel="preload" as="font" href="fonts/DMSans_700Bold.woff" type="font/woff" crossorigin>
+
+<script>try{document.documentElement.classList.toggle("light",localStorage.theme==="light")}catch{}</script>
+<link rel="stylesheet" href="style.css?v=10"><link rel="stylesheet" href="upgrade.css?v=10"><link rel="stylesheet" href="orbit.css?v=11">
+<script src="site.js?v=10" defer></script>
+
+
+
+
+<meta property="og:title" content="One adapter, two names">
+<meta property="og:description" content="A client could request a LoRA adapter by its public name and pass validation. The same request could fail moments later when the worker tried to load it.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://bhumika-231206.github.io/lora-aliases.html">
+<meta property="og:image" content="https://bhumika-231206.github.io/share.png?v=10">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image:alt" content="Bhumika Gupta, software engineering and applied ML, with a copper and ivory origami crane">
+</head>
+<body id="top"><div id="halo"></div>
+<div class="reading-progress" aria-hidden="true"></div>
+<svg xmlns="http://www.w3.org/2000/svg" class="sprites" aria-hidden="true">
+<symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.77 2.72 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.58-.29-5.29-1.28-5.29-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.48.11-3.08 0 0 .98-.31 3.19 1.19a11.15 11.15 0 0 1 5.81 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.79.12 3.08.75.82 1.19 1.85 1.19 3.12 0 4.46-2.72 5.43-5.3 5.72.42.36.79 1.07.79 2.16v3.18c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+<symbol id="li" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M3 1.5h18A1.5 1.5 0 0 1 22.5 3v18a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 21V3A1.5 1.5 0 0 1 3 1.5Zm1.67 8.1v9.73h3.08V9.6Zm1.54-5.01a1.78 1.78 0 1 0 0 3.56 1.78 1.78 0 1 0 0-3.56Zm3.72 5.01v9.73H13v-4.8c0-1.28.24-2.53 1.86-2.53 1.59 0 1.61 1.48 1.61 2.61v4.72h3.07V14c0-2.62-.57-4.63-3.61-4.63-1.45 0-2.42.79-2.82 1.54h-.04V9.6Z"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.4" width="20" height="15.2" rx="2.4"/><path d="m3 6 9 6.5L21 6"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Zm0 0v6h6M8 12h8m-8 4h6"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="merge" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="13" r="2.5"/><path d="M6 7.5v9M6 7q2 6 9.5 6"/></symbol>
+<symbol id="draft" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M6 7.5v9m12 0V8q0-3-3-3h-3" stroke-dasharray="2 3"/></symbol>
+<symbol id="copy-symbol" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.3"/><path d="M15 5V4a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 4v9.5A1.5 1.5 0 0 0 4 15h1"/></symbol>
+</svg>
+<a class="skip" href="#reading">Skip to article</a>
+
+<header>
+ <div class="wrap bar">
+  <a class="monogram" href="/#top" aria-label="Bhumika Gupta, home">BG<span>.</span></a>
+  <nav id="navigation" aria-label="Main"><a href="/#about">About</a><a href="/#projects">Projects</a><a href="/#opensource">Open source</a><a href="/#playground">Playground</a><a href="/#notes">Notes</a><a href="/#contact">Contact</a></nav>
+  <div class="util"><button id="fast" aria-label="Search portfolio" title="Search portfolio (Ctrl or Cmd + K)"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m16 16 5 5"/></svg><span>⌘ K</span></button><button id="theme" aria-label="Switch theme"></button><a class="btn resume" href="Bhumika-Gupta-Resume.pdf?v=20261230" download><svg><use href="#file"/></svg>Résumé</a></div>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><span></span><span></span></button>
+ </div>
+</header><main class="wrap prose" id="reading"><div class="kind">Superlinked #1519 · Merged · Dec 30, 2026</div>
+<h1>One adapter, two names</h1><p class="lede">A client could request a LoRA adapter by its public name and pass validation. The same request could fail moments later when the worker tried to load it.</p>
+<h2>Where the names diverged</h2>
+<p>LoRA adapters let one model handle different tasks by loading small sets of learned weights. In Superlinked’s inference server, a profile can give an adapter a public name. The registry tracks that same adapter by its source ID. Passing the public name all the way to the worker meant the registry could miss an adapter it already knew about.</p>
+<h2>Resolve the name once</h2>
+<p>Direct HTTP requests and queued jobs share a step that combines runtime options. I changed that step to resolve a validated name to its source ID. Loading, cache lookups and inference now use the same identifier.</p>
+<p>There was one case where a lookup could give more than one answer. If a name was ambiguous, I made the request fail explicitly. I also kept the existing rules for selecting the base model and for callers that supply a source ID directly.</p>
+<h2>Testing the change</h2>
+<p>Eight of the first ten new test cases failed before the fix. After the change, 65 targeted tests passed locally, including checks for adapter selection and compatibility with SGLang. My local environment lacked dependencies for the full integration suite. The pull request merged on December 30, 2026.</p>
+<p class="caption">I used AI assistance while developing this change.</p>
+<div class="refs"><a href="https://github.com/superlinked/sie/pull/1519">Pull request on GitHub</a><a href="/#studies">All case studies</a></div></main><dialog id="finder" aria-label="Search portfolio"><div><input placeholder="Search projects, notes and actions" aria-label="Search projects, notes and actions" id="query" autocomplete="off" autofocus><button id="esc" aria-label="Close search">Esc</button></div><div id="results"></div><p id="hint" role="status"></p></dialog></body></html>
