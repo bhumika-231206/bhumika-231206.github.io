@@ -11,11 +11,11 @@
 <link rel="preload" href="fonts/Fraunces_400Regular.woff" as="font" type="font/woff" crossorigin>
 <script src="field.js?v=10" defer></script>
 <script>try{document.documentElement.classList.toggle("light",localStorage.theme==="light")}catch{}</script>
-<link rel="stylesheet" href="style.css?v=10"><link rel="stylesheet" href="upgrade.css?v=10"><link rel="stylesheet" href="orbit.css?v=16">
-<script src="site.js?v=10" defer></script>
+<link rel="stylesheet" href="style.css?v=10"><link rel="stylesheet" href="upgrade.css?v=10"><link rel="stylesheet" href="orbit.css?v=17">
+<script src="site.js?v=17" defer></script>
 <script src="lab.js" defer></script>
 <script src="github.js?v=10" defer></script>
-<script src="main.js?v=10" defer></script>
+<script src="main.js?v=17" defer></script>
 <script src="scroll.js?v=12" defer></script>
 <script src="flight.js?v=12" defer></script>
 <meta property="og:title" content="Bhumika Gupta · Software Engineering &amp; Applied ML">
@@ -54,6 +54,7 @@
   <p class="hello">Hello, I’m</p>
   <h1>Bhumika<br>Gupta<span>.</span></h1>
   <p class="discipline">Software engineering <span>&amp;</span> applied ML</p>
+  <a class="internship" href="#contact">Available for Summer 2027 internships</a>
   <div class="actions">
    <a class="btn resume" href="Bhumika-Gupta-Resume.pdf?v=20261230-portfolio" download>Download CV</a>
    <a class="btn primary" href="#contact">Contact me</a>
@@ -74,12 +75,13 @@
 <section id="about" class="wrap split">
  <div class="about-story"><h2>About <span class="together">me<i aria-hidden="true" class="paper sprig"></i></span></h2>
  <figure class="portrait"><img src="bhumika.webp?v=15" width="1254" height="1254" alt="Bhumika Gupta" decoding="async" loading="lazy"></figure>
- <p>I’m a computer science student at <strong>IIIT Vadodara</strong>. I build developer tools and contribute to open-source projects. I’m looking for a Summer 2027 internship.</p>
- <p>I study how models behave when the data changes. In <a target="_blank" rel="noopener" href="https://github.com/bhumika-231206/DriftGuard">DriftGuard</a>, I tested 50 simulated batches to distinguish changes in the data from drops in prediction quality. My <a target="_blank" rel="noopener" href="https://github.com/bhumika-231206/ml-research-lab">ML Research Lab</a> covers 11 controlled studies and two real-data benchmarks.</p>
+ <p>I’m a computer science student at <strong>IIIT Vadodara</strong>. I build developer tools and contribute to open-source projects. I’m especially interested in how people decide when to trust a model.</p>
+ <p><strong>Currently building &amp; exploring</strong> · I’m testing how changes in data affect model reliability. My <a href="https://github.com/bhumika-231206/ml-research-lab">ML Research Lab</a> brings together 11 controlled studies and two real-data benchmarks.</p>
  <p>I’m joint secretary of the Eloquence Club and previously served as class representative. Outside of code, I enjoy theatre and cricket.</p></div>
  <div class="bio">
- <div><svg class="bio-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6V4q0-2 2-2h4q2 0 2 2v2M4 6h16q2 0 2 2v11q0 2-2 2H4q-2 0-2-2V8q0-2 2-2ZM2 11q10 5 20 0M12 12v4"/></svg><div class="when">Dec 2026 – Present</div><h3>Analyst Intern</h3><p>At Advantrix Consulting LLP, I work on procurement analytics and automation for TaskWalk.</p></div>
- <div><svg class="bio-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5Zm4 3v5q6 5 12 0v-5m4-3v8"/></svg><div class="when">2025 – 2029</div><h3>B.Tech in Computer Science and Engineering</h3><p>IIIT Vadodara, International Campus Diu · CGPA 8.65/10</p></div>
+ <div><svg class="bio-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6V4q0-2 2-2h4q2 0 2 2v2M4 6h16q2 0 2 2v11q0 2-2 2H4q-2 0-2-2V8q0-2 2-2ZM2 11q10 5 20 0M12 12v4"/></svg><div class="when">Dec 2026 – Present</div><h3>Analyst Intern</h3><p>At Advantrix Consulting LLP, I support procurement automation by testing supplier validation APIs in Postman and checking TaskWalk’s supplier data for mismatches.</p></div>
+ <div><svg class="bio-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5Zm4 3v5q6 5 12 0v-5m4-3v8"/></svg><div class="when">2025 – 2029</div><h3>B.Tech in Computer Science and Engineering</h3><p>IIIT Vadodara, International Campus Diu · CGPA 8.65/10</p>
+   <p class="credential"><a href="https://coursera.org/verify/professional-cert/AH20ZMEJH8UF" target="_blank" rel="noopener">Object-Oriented Programming · Coursera ↗</a></p></div>
  <div><svg class="bio-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 3l-4 18"/></svg><h3>Tools I use</h3><p>Python, C++, SQL, TypeScript, scikit-learn, FastAPI, React, PostgreSQL, Docker, pytest and GitHub Actions.</p></div>
  </div>
 </section>
@@ -108,7 +110,8 @@
     <p>I simulated 97,238 arrivals across 700 runs. On unseen queue configurations, XGBoost cut mean absolute error by 46% compared with a historical baseline.</p>
     <div class="stack">Python · XGBoost · FastAPI · React</div>
     <div class="links"><button class="read" data-case="queue" aria-haspopup="dialog">Case study <svg><use href="#plus"/></svg></button>
-    <a target="_blank" rel="noopener" href="https://bhumika-231206.github.io/QueueLess/">Try scenarios</a></div>
+    <a target="_blank" rel="noopener" href="https://bhumika-231206.github.io/QueueLess/">Try scenarios</a>
+    <a href="https://github.com/bhumika-231206/QueueLess" target="_blank" rel="noopener" aria-label="QueueLess on GitHub">GitHub</a></div>
    </div>
   </article>
   <article>
@@ -129,7 +132,8 @@
     <p>I built the tool I wanted when I started contributing. It explains how labels, activity and availability affect issue rankings and lets contributors track progress privately.</p>
     <div class="stack">React · FastAPI · PostgreSQL</div>
     <div class="links"><button class="read" data-case="compass" aria-haspopup="dialog">Case study <svg><use href="#plus"/></svg></button>
-    <a target="_blank" rel="noopener" href="https://opensource-compass-v2.onrender.com/">Open app</a></div>
+    <a target="_blank" rel="noopener" href="https://opensource-compass-v2.onrender.com/">Open app</a>
+    <a href="https://github.com/bhumika-231206/opensource-compass-v2" target="_blank" rel="noopener" aria-label="opensource-compass-v2 on GitHub">GitHub</a></div>
    </div>
   </article>
   <article id="phishguard">
@@ -150,17 +154,41 @@
     <a target="_blank" rel="noopener" href="https://phishguard-bhumika-demo.expertcanal16.chatgpt.site/">View demo</a></div>
    </div>
   </article>
+  <article id="driftguard">
+   <div class="panel drift">
+    <div class="mini">
+     <div class="topline"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 13h5l4-9 4 16 4-10 2 3h3"/></svg>DriftGuard</div>
+     <div class="tabs" role="group" aria-label="Simulated change"><button aria-pressed="true">Input shift</button><button aria-pressed="false">Concept shift</button></div>
+     <div class="bars" aria-live="polite">
+      <div>Data drift alerts <strong>10/10</strong></div>
+      <div class="rail"><div style="width:100%"></div></div>
+      <div>Performance alerts <strong>0/10</strong></div>
+      <div class="rail"><div style="width:0%"></div></div>
+     </div>
+     <div class="fine">An unrelated input changed. No performance alert fired.</div>
+    </div>
+   </div>
+   <div class="project">
+    <div class="kind">Model monitoring</div>
+    <h3>DriftGuard</h3>
+    <p>When the data changes, does the model need retraining? I built a dashboard that separates changes in inputs from drops in prediction quality. I tested it on 50 simulated batches, including cases with missing data and delayed labels.</p>
+    <div class="stack">Python · FastAPI · SQLite · Docker</div>
+    <div class="links"><button class="read" data-case="drift" aria-haspopup="dialog">Case study <svg><use href="#plus"/></svg></button>
+    <a href="https://github.com/bhumika-231206/DriftGuard/blob/main/examples/benchmark.json" target="_blank" rel="noopener">Results</a>
+    <a href="https://github.com/bhumika-231206/DriftGuard" target="_blank" rel="noopener" aria-label="DriftGuard on GitHub">GitHub</a></div>
+   </div>
+  </article>
  </div>
 </section>
 
 <section id="opensource">
 <div class="wrap roomy">
 <div class="spread"><h2>GitHub activity</h2><div class="sync"><span id="sync" role="status">Checking GitHub…</span><button id="refresh" aria-label="Refresh GitHub activity" title="Refresh GitHub activity"><svg viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 1.7 6M4 5v6h6"/></svg></button></div></div>
-<p>My public pull requests in other people’s repositories.</p>
+<p>Among my merged pull requests is <a class="highlight" href="https://github.com/microsoft/FLAML/pull/1781">Microsoft FLAML #1781</a>, where I added six regression tests for a token classification crash.</p>
 <div id="featured-merges" aria-labelledby="featured-title">
 <h3 class="kind" id="featured-title">Featured merges</h3>
 <div class="merge-list">
-<a href="https://github.com/microsoft/FLAML/pull/1781" target="_blank" rel="noopener noreferrer"><strong><svg aria-hidden="true"><use href="#merge"/></svg>Microsoft FLAML <small>#1781</small></strong><p>Fixed a token classification crash in AutoML.predict. Added six regression tests, including two that train a small BERT model.</p></a>
+<a href="https://github.com/microsoft/FLAML/pull/1781" target="_blank" rel="noopener noreferrer"><strong><svg aria-hidden="true"><use href="#merge"/></svg>Microsoft FLAML <small>#1781</small></strong><p>Fixed a crash in AutoML.predict and tested the fix by training a small BERT model.</p></a>
 <a href="https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13" target="_blank" rel="noopener noreferrer"><strong><svg aria-hidden="true"><use href="#merge"/></svg>Ads Ranking Pipeline <small>#13</small></strong><p>Compared off-policy estimators across eight simulations. The doubly robust method reduced absolute click-through rate bias from 4.96 to 1.19 percentage points.</p></a>
 <a href="https://github.com/cspgen/cspgen/pull/61" target="_blank" rel="noopener noreferrer"><strong><svg aria-hidden="true"><use href="#merge"/></svg>CSPGen <small>#61</small></strong><p>Prevented label leakage in bipartite graphs by randomizing vertex IDs and edge order. Added 31 regression cases.</p></a>
 </div></div>
