@@ -18,6 +18,15 @@ const projects = {
       'I integrated GitHub OAuth with PKCE so contributors can save private notes and bookmarks in PostgreSQL. The app runs on Render and may take a moment to wake up.'
     ]
   },
+  drift: {
+    title: 'DriftGuard', repo: 'DriftGuard',
+    demo: 'https://github.com/bhumika-231206/DriftGuard/blob/main/docs/METHODOLOGY.md', label: 'Read methodology',
+    story: [
+      'A model can keep making good predictions even when an input changes. It can also start making mistakes while the inputs look familiar. I wanted the dashboard to distinguish those two cases.',
+      'I changed an irrelevant feature in ten simulated batches. All ten triggered a distribution alert and none triggered a performance alert. Then I changed the relationship between inputs and outcomes. All ten batches triggered a performance alert without a distribution alert.',
+      'I also tested missing measurements and delayed labels. When the correct answers are unavailable, the dashboard flags insufficient evidence. These controlled trials do not establish production performance.'
+    ]
+  },
   shield: {
     title: 'PhishGuard', repo: 'PhishGuard',
     demo: 'https://phishguard-bhumika-demo.expertcanal16.chatgpt.site/', label: 'View demo',
@@ -36,7 +45,7 @@ document.querySelectorAll('[data-case]').forEach(button => {
     select('#case-title').textContent = item.title;
     const cover=select('#study .cover');
     cover.replaceChildren();
-    if (id !== 'shield') {
+    if (id === 'queue' || id === 'compass') {
       const image = new Image();
       image.src = id === 'queue' ? 'queueless.png' : 'compass.webp';
       image.alt = item.title + ' interface with sample data';
@@ -87,6 +96,14 @@ document.querySelectorAll('.tabs').forEach(group => {
    } else if (panel.matches('.compass')) {
      panel.querySelector('[data-taken]').hidden=!!index;
      panel.querySelector('.fine').textContent=(index?2:3)+' example issues';
+   } else if (panel.matches('.drift')) {
+     panel.querySelectorAll('.bars strong').forEach((count,i)=>{
+       count.textContent=i===index?'10/10':'0/10';
+       panel.querySelectorAll('.rail div')[i].style.width=i===index?'100%':'0%';
+     });
+     panel.querySelector('.fine').textContent=index
+       ? 'The relationship between inputs and outcomes changed.'
+       : 'An unrelated input changed. No performance alert fired.';
    } else {
      const accuracy=index?'81.89%':'50.12%';
      panel.querySelector('.ring').style.setProperty('--percent',accuracy);
@@ -121,7 +138,7 @@ const contours=[
  t=>'M -35 '+(295+98*t)+' C 95 '+(312-106*t)+' 120 '+(-120+368*t)+' 329 '+(46+58*t)+' S 545 '+(280+186*t)+' 650 '+(125+212*t),
  t=>'M -20 '+(55+240*t)+' C 196 '+(40-71*t)+' 73 '+(567-244*t)+' 370 '+(351-79*t)+' S 546 '+(-131+302*t)+' 675 '+(13+98*t)
 ];
-document.querySelectorAll('.panel').forEach((el,i)=>drawLines(el,600,400,27,contours[i]));
+document.querySelectorAll('.panel').forEach((el,i)=>drawLines(el,600,400,27,contours[i % contours.length]));
 drawLines(select('.flow'),800,400,65,t=>
   'M -30 '+(318-138*t)+' C 178 '+(91+159*t)+' 202 '+(43+339*t)+' 400 '+(180+102*t)+
   ' S 640 '+(458-460*t)+' 832 '+(202-208*t),true);
